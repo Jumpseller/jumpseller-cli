@@ -11,10 +11,10 @@ Run commands and subcommands with `--help` for more information.
 
 ## Installation
 
-Install the Jumpseller CLI globally with npm:
+Install the Jumpseller CLI globally from GitHub with npm (requires git):
 
 ```bash
-npm i -g @jumpseller/cli
+npm i -g github:Jumpseller/jumpseller-cli
 ```
 
 ```bash
